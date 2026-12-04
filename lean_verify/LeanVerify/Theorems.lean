@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms orionx_reentrancy_blocked
+#print axioms orionx_underpaid_rejected
+#print axioms orionx_zero_owner_rejected
+#print axioms orionx_mint_preserves_cap
+#print axioms orionx_mint_conserves_supply_diff
+end LeanVerify
